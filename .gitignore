@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.attendance_*.tmp
+attendance_dry_run.json
+test_*.json
+*.tmp.json
